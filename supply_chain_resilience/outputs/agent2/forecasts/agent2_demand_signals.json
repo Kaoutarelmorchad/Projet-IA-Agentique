@@ -1,0 +1,272 @@
+{
+    "metadata": {
+        "agent": "Agent 2 - Prévisionniste-Demande",
+        "version": "1.0.0",
+        "signal_type": "demand_forecasts",
+        "generated_at": "2026-12-09T08:10:50.695868+00:00",
+        "forecast_origin": "2016-05-22",
+        "forecast_start": "2016-05-23",
+        "forecast_end": "2016-06-19",
+        "forecast_horizon_days": 28,
+        "dataset": "M5 Forecasting",
+        "scope": "Échantillon expérimental de 600 séries sur 30 490"
+    },
+    "summary": {
+        "total_predicted_sales": 22951.99,
+        "average_daily_predicted_sales": 819.71,
+        "daily_signal_count": 28,
+        "category_signal_count": 3
+    },
+    "daily_signals": [
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-23",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-23",
+            "predicted_sales": 715.82,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-24",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-24",
+            "predicted_sales": 679.26,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-25",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-25",
+            "predicted_sales": 686.01,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-26",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-26",
+            "predicted_sales": 693.38,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-27",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-27",
+            "predicted_sales": 758.37,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-28",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-28",
+            "predicted_sales": 940.13,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-29",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-29",
+            "predicted_sales": 933.53,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-30",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-30",
+            "predicted_sales": 739.85,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-05-31",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-05-31",
+            "predicted_sales": 725.2,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-01",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-01",
+            "predicted_sales": 791.62,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-02",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-02",
+            "predicted_sales": 797.19,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-03",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-03",
+            "predicted_sales": 853.19,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-04",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-04",
+            "predicted_sales": 995.8,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-05",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-05",
+            "predicted_sales": 997.37,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-06",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-06",
+            "predicted_sales": 811.73,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-07",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-07",
+            "predicted_sales": 766.18,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-08",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-08",
+            "predicted_sales": 759.12,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-09",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-09",
+            "predicted_sales": 771.64,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-10",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-10",
+            "predicted_sales": 812.33,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-11",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-11",
+            "predicted_sales": 988.78,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-12",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-12",
+            "predicted_sales": 984.47,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-13",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-13",
+            "predicted_sales": 768.84,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-14",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-14",
+            "predicted_sales": 749.1,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-15",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-15",
+            "predicted_sales": 763.29,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-16",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-16",
+            "predicted_sales": 733.04,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-17",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-17",
+            "predicted_sales": 804.15,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-18",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-18",
+            "predicted_sales": 974.49,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_DAILY_2016-06-19",
+            "signal_type": "daily_demand_forecast",
+            "date": "2016-06-19",
+            "predicted_sales": 958.11,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        }
+    ],
+    "category_signals": [
+        {
+            "signal_id": "DEMAND_CATEGORY_FOODS",
+            "signal_type": "category_demand_forecast",
+            "category": "FOODS",
+            "predicted_sales": 12498.73,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_CATEGORY_HOUSEHOLD",
+            "signal_type": "category_demand_forecast",
+            "category": "HOUSEHOLD",
+            "predicted_sales": 5786.36,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        },
+        {
+            "signal_id": "DEMAND_CATEGORY_HOBBIES",
+            "signal_type": "category_demand_forecast",
+            "category": "HOBBIES",
+            "predicted_sales": 4666.9,
+            "source_agent": "Agent 2 - Prévisionniste-Demande",
+            "model": "RandomForestRegressor"
+        }
+    ]
+}

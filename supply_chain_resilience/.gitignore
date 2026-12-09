@@ -1,6 +1,15 @@
-.venv/
+﻿.venv/
 __pycache__/
 *.py[cod]
 .pytest_cache/
 .ipynb_checkpoints/
 pytest_temp/
+
+# Données M5 originales
+data/m5/
+
+# Artefacts volumineux de l'Agent 2
+outputs/agent2/models/
+outputs/agent2/m5_prepared_parts/
+*.joblib
+*.parquet
